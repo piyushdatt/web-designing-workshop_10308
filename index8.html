@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student ID Card</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+        }
+
+        .id-card {
+            width: 500px;
+            margin: 30px auto;
+            padding: 20px;
+            border: 3px solid navy;
+            border-radius: 20px;
+            background-color: white;
+        }
+
+        .header {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 12px;
+        }
+
+        .photo {
+            width: 130px;
+            height: 150px;
+            border: 2px solid navy;
+            margin: 20px auto;
+            text-align: center;
+            line-height: 150px;
+        }
+
+        .details {
+            font-size: 20px;
+            margin: 20px 10px;
+        }
+
+        .details p {
+            border-bottom: 1px solid lightgray;
+            padding: 10px;
+        }
+
+        .label {
+            color: navy;
+            font-weight: bold;
+        }
+
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            margin-top: 30px;
+        }
+
+        button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 25px;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            button {
+                display: none;
+            }
+
+            .id-card {
+                margin: 30px auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="id-card">
+
+        <div class="header">
+            <h1>ABES ENGINEERING COLLEGE</h1>
+            <p>Ghaziabad, Uttar Pradesh</p>
+            <h2>STUDENT ID CARD</h2>
+        </div>
+
+        <div class="photo">
+            Student Photo
+        </div>
+
+        <div class="details">
+
+            <p>
+                <span class="label">Name:</span>
+                Piyush Datt Mishra
+            </p>
+
+            <p>
+                <span class="label">Roll No:</span>
+                40
+            </p>
+
+            <p>
+                <span class="label">Course:</span>
+                B.Tech CSE(AI/ML)
+            </p>
+
+            <p>
+                <span class="label">Year:</span>
+                First Year
+            </p>
+
+            <p>
+                <span class="label">Session:</span>
+                2026-2030
+            </p>
+
+        </div>
+
+        <div class="footer">
+            <b>Valid Till: 2030</b>
+            <b>Authorized Signature</b>
+        </div>
+
+    </div>
+
+    <button onclick="window.print()">Print ID Card</button>
+
+</body>
+</html>
